@@ -2,13 +2,8 @@
 {
   public static string Remove(string s)
   {
-    int index = s.LastIndexOf('!');
+    char c = s[s.Length - 1];
 
-    if (index > -1)
-    {
-      return s.Remove(index, 1);
-    }
-
-    return s;
+    return c == '!' ? s.Substring(0, s.Length - 1) : s;
   }
 }
