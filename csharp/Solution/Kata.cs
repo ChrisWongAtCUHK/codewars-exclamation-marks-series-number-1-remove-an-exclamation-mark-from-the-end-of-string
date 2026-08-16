@@ -2,6 +2,13 @@
 {
   public static string Remove(string s)
   {
-    //coding and coding....
+    int index = s.LastIndexOf('!');
+
+    if (index > -1)
+    {
+      return s.Remove(index, 1);
+    }
+
+    return s;
   }
 }
